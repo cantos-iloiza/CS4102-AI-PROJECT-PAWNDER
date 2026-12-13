@@ -28,6 +28,8 @@
 
 The name combines **"paw"** (animals) and **"finder"** (the act of finding): helping people find animals that need help, and helping those animals be found by rescuers and by families who will give them a home.
 
+| **AI Video Presentation** | [Watch the presentation](https://drive.google.com/file/d/1QYXt5bKzR6ElPDT0ju-xY_mC0_QNkCH6/view?usp=sharing) |
+
 > 🎓 Final project for **IT 331: Application Development and Emerging Technologies**, Group 2.
 > College of Informatics and Computing Sciences, Batangas State University – The National Engineering University (Alangilan Campus)
 
